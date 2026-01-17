@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+    	<meta charset="utf-8">
+    	<title>Mi primer sitio web></title>
+    	<link rel="stylesheet" type="text/css" href="estilo2.css" media="all">
+    </head>
+    <body>
+<header>
+        <img src="algebra.PNG" width= "100%; height: auto;" alt="">
+
+    <nav>
+    <ul>
+        <li> <a href="inicio.html">Inicio</a></li>
+        <li> <a href="conceptos.html">Conceptos del algebra</a></li>
+        <li> <a href="video.html">Tutorial</a></li>
+        <li> <a href="contacto.html">Contacto</a></li>
+
+    </ul>
+</nav>
+</header>
+<!-- TÍTULO PRINCIPAL -->
+  <h1 class="titulo-seccion">Conceptos del Álgebra</h1>
+
+  
+  <!-- TABLA -->
+  <div class="contenedor-tabla">
+    <table>
+      <thead>
+        <tr>
+          <th>Concepto</th>
+          <th>Definición</th>
+          <th>Ejemplo</th>
+          <th>Utilidad / Uso</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Variable</td>
+          <td>Símbolo que representa un valor que puede cambiar.</td>
+          <td>x, y, z</td>
+          <td>Representa cantidades desconocidas.</td>
+        </tr>
+
+        <tr>
+          <td>Constante</td>
+          <td>Valor fijo que no cambia.</td>
+          <td>5, -3, 10</td>
+          <td>Números definidos.</td>
+        </tr>
+
+        <tr>
+          <td>Expresión algebraica</td>
+          <td>Combinación de números, letras y operaciones.</td>
+          <td>3x + 2</td>
+          <td>Modela situaciones matemáticas.</td>
+        </tr>
+
+        <tr>
+          <td>Término algebraico</td>
+          <td>Cada parte de una expresión.</td>
+          <td>3x</td>
+          <td>Componentes de una expresión.</td>
+        </tr>
+
+        <tr>
+          <td>Coeficiente</td>
+          <td>Número que acompaña a la variable.</td>
+          <td>En 5x, el 5</td>
+          <td>Indica cuántas veces se toma la variable.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+<footer><p> Carla Mendez, Leslie Gomez - Cbta44.com</p>
+</footer>
+
+
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+
+    <head>
+    	<meta charset="utf-8">
+    	<title>Mi primer sitio web></title>
+    	<link rel="stylesheet" type="text/css" href="estilo 4.css" media="all">
+    </head>
+    <body>
+<header>
+ <div class="logotipo">
+    <img src="banner3.JPG" width= "100%; height: auto;" alt="">
+    </div>
+    <nav>
+    <ul>
+        <li> <a href="inicio.html">Inicio</a></li>
+        <li> <a href="conceptos.html">Conceptos del algebra</a></li>
+        <li> <a href="video.html">Tutorial</a></li>
+        <li> <a href="contacto.html">Contacto</a></li>
+
+    </ul>
+</nav>
+</header>
+
+  <section class="contacto">
+  
+  <div class="info-contacto">
+    <h2>Contacto</h2>
+    <p>El álgebra es una herramienta esencial para comprender relaciones matemáticas
+      y resolver problemas de la vida diaria. Si deseas más información o tienes
+      alguna duda, puedes ponerte en contacto con nosotros.</p>
+
+    <ul>
+      <li>📧 carlamendez1015@gmail.com</li>
+      <li>📧 lesli10canas@gmail.com</li>
+      <li>📍 Yajalón, Chiapas, México</li>
+      <li>📞 +52 919 137 0669</li>
+    </ul>
+  </div>
+
+  <div class="mensaje-contacto">
+    <h3>¿Tienes alguna duda?</h3>
+    <p>Estamos disponibles para resolver preguntas relacionadas con el
+      álgebra y sus aplicaciones educativas.</p>
+  </div>
+</section>
+
+<footer><p> Carla Mendez, Leslie Gomez - Cbta44.com</p>
+</footer>
+
+</body>
+</html>
+
+.contacto {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 10px;
+}
+
+.info-contacto,
+.mensaje-contacto {
+  width: 48%;
+  background: linear-gradient(180deg, #f8f9fb, #eef1f5);
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #d6dbe2;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #1e3d59;
+  margin-top: 30px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.info-contacto p,
+.mensaje-contacto p {
+  color: #333;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.info-contacto ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.info-contacto li {
+  margin: 12px 0;
+  font-size: 15px;
+  color: #1e3d59;
+  padding-left: 10px;
+  border-left: 3px solid #2a4d69;
+}
+
+.mensaje-contacto h3 {
+  font-size: 20px;
+  color: #2a4d69;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #2a4d69;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.info-contacto:hover,
+.mensaje-contacto:hover {
+  transform: translateY(-4px);
+  transition: 0.3s ease;
+}
+footer {
+  background-color: #808080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+
+.Inicio{
+  background: #ffffff;
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;   
+  padding: 25px 30px;
+  border: 2px solid #1f3c88;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.Inicio h1{
+  text-align: center;
+  font-size: 28px;   /* ya no enorme */
+  color: #1f3c88;
+  margin-bottom: 8px;
+}
+
+.Inicio h2{
+  text-align: center;
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.Inicio p{
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 12px;
+}
+
+footer {
+  background-color: #808080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f3;
+  color: #333;
+}
+
+
+.banner {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.titulo-seccion {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #3a4f3c;
+  margin: 40px 0 15px 0;
+  letter-spacing: 1px;
+}
+
+/* detalle decorativo pequeño */
+.titulo-seccion::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 5px;
+  background-color: #778899;
+  margin: 10px auto 0 auto;
+  border-radius: 20px;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  margin-top: 20px;
+}
+
+/* ENCABEZADOS */
+th {
+  background-color: #778899;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #c9d4c9;
+  font-size: 15px;
+}
+
+/* CELDAS */
+td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #c9d4c9;
+  font-size: 14px;
+}
+
+tr:nth-child(even) {
+  background-color: #eef2ee;
+}
+footer {
+  background-color: #808080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+
+}
+
+.video-contenedor {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.video-contenedor video {
+  width: 70%;
+  max-width: 900px;
+  height: auto;
+}
+
+
+h1, h2{
+    text-align: center;
+}
+
+h1 {
+   color: #1e40af; 
+}
+
+h2 {
+   color: #2563eb;  
+
+}
+
+footer {
+  background-color: #808080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+
+
+<!DOCTYPE html>
+<html>
+
+    <head>
+    	<meta charset="utf-8">
+    	<title>Mi primer sitio web></title>
+    	<link rel="stylesheet" type="text/css" href="estilo.css" media="all">
+    </head>
+    <body>
+<header>
+    <div class="logotipo">
+    <img src="banner.jpeg" width= "100%; height: auto;" alt="">
+    </div>
+    <nav>
+    <ul>
+        <li> <a href="inicio.html">Inicio</a></li>
+        <li> <a href="conceptos.html">Conceptos del algebra</a></li>
+        <li> <a href="video.html">Tutorial</a></li>
+        <li> <a href="contacto.html">Contacto</a></li>
+
+    </ul>
+</nav>
+</header>
+<section class="Inicio">
+   <h1>Algebra<h/1>
+
+     <h2>El lenguaje de las matematicas<h/2>
+
+     <p>El algebra es una rama de las matematicas que utilizan letras, simbolos y numeros para representar cantidades y relaciones. Su obetivo principal es resolver problemas y comprender situaciones donde los valores pueden cambiar.<p/>
+     
+     <p>La importancia del álgebra radica en que proporciona un lenguaje universal para el razonamiento y la resolución de problemas, permitiendo generalizar relaciones, modelar situaciones complejas y tomar decisiones informadas, siendo fundamental no solo en matemáticas, sino también en ingeniería, finanzas, computación y ciencias, y desarrollando habilidades lógicas y analíticas para la vida diaria. Gracias al algebra, es posible analizar patrones, formular ecuaciones y aplicar soluciones matematicas en la vida cotidiana, la ciencia, la tecnologia y la economia. <p/>
+</section>
+
+<footer><p> Carla Mendez, Leslie Gomez - Cbta44.com</p>
+</footer>
+
+
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+
+    <head>
+    	<meta charset="utf-8">
+    	<title>Mi primer sitio web></title>
+    	<link rel="stylesheet" type="text/css" href="estilo3.css" media="all">
+    </head>
+    <body>
+<header>
+    <img src="banner4.JPG" width= "100%; height: auto;" alt="">
+    </div>
+    <nav>
+    <ul>
+        <li> <a href="inicio.html">Inicio</a></li>
+        <li> <a href="concepto.html">Conceptos del algebra</a></li>
+        <li> <a href=video.html">Tutorial</a></li>
+        <li> <a href="contacto.html">Contacto</a></li>
+
+    </ul>
+</nav>
+</header>
+<main>
+ <h1>Álgebra desde cero</h1>
+ <h2>Suma de Expresiones algebraicas</h2>
+
+<div class="video-contenedor">
+  <video controls>
+    <source src="algebra.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+   </video>
+ </div>
+</main>
+
+<footer><p> Carla Mendez, Leslie Gomez - Cbta44.com</p>
+</footer>
+
+
+</body>
+</html>
